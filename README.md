@@ -1,51 +1,31 @@
-"# Weather-DATA-ANALYSIS" 
+# Weather data analysis
 
+Exploratory and seasonal analysis of weather observations using pandas, seaborn, Matplotlib, SciPy and statsmodels.
 
-## **Day 1: Exploratory Data Analysis (EDA)**  
-### **Objectives**  
-1. Load and clean the dataset.  
-2. Perform basic exploratory analysis.  
-3. Create visualizations using **Seaborn**.  
+## Exploratory analysis
 
----
+The [notebook](notebooks/1_eda.ipynb) examines temperature distributions, changes over time and the relationship between humidity and rainfall.
 
-### **Key Findings**  
-1. **Temperature Distribution**:  
-   - Most temperatures cluster between 10°C and 25°C.  
-   - A slight bimodal distribution suggests seasonal patterns.  
-   ![Temperature Distribution](outputs/temp_distribution.png)  
+![Temperature distribution](outputs/Temperature%20Distribution%20%28Histogram%20%2B%20KDE%29.png)
 
-2. **Temperature Over Time**:  
-   - Clear seasonal trends with peaks in summer and troughs in winter.  
-   ![Temperature Over Time](outputs/temp_over_time.png)  
+![Temperature over time](outputs/Temperature%20Trends%20Over%20Time.png)
 
-3. **Humidity vs. Rainfall**:  
-   - Higher humidity correlates with increased rainfall.  
-   - Warmer temperatures (color gradient) show less frequent rainfall.  
-   ![Humidity vs. Rainfall](outputs/humidity_rainfall.png) 
+![Humidity and rainfall](outputs/Humidity%20vs.%20Rainfall.png)
 
-   ## **Day 2: Advanced Analysis**
-### Key Findings
-1. **Correlations**:
-   - Humidity and rainfall are strongly correlated (+0.7).
-   - Temperature and humidity show a negative correlation (-0.6).
-2. **Seasonal Decomposition**:
-   - Clear yearly seasonality with summer peaks.
-   - No significant long-term trend observed.
-3. **Hypothesis Testing**:
-   - Summer temperatures are significantly hotter than winter (p < 0.001).
+## Seasonal analysis
 
-### Visualizations
-![Correlation Heatmap](outputs/correlation_heatmap.png)
-![Seasonal Decomposition](outputs/seasonal_decomposition.png)
-![Seasonal Box Plot](outputs/seasonal_boxplot.png)
+The analysis also includes correlation plots, seasonal decomposition and comparisons of temperatures by season.
 
+![Correlation heatmap](outputs/correlation_heatmap.png)
 
-## **Deployment**  
-Explore the interactive dashboard here: [Live Demo](https://anisbk00-weather-data-analysis-scriptsapp-f5io2t.streamlit.app/)
+![Seasonal decomposition](outputs/seasonal_decomposition.png)
 
+![Seasonal box plot](outputs/seasonal_boxplot.png)
 
-### **Run Locally**  
-1. Install dependencies:  
-   ```bash  
-   pip install -r requirements.txt  
+## Files
+
+- [data](data/): original and cleaned weather data.
+- [notebooks/1_eda.ipynb](notebooks/1_eda.ipynb): exploratory analysis.
+- [scripts/app.py](scripts/app.py): Streamlit dashboard prototype.
+
+The notebook dependencies are listed in [requirements.txt](requirements.txt). The dashboard additionally requires Streamlit and uses a machine-specific CSV path that must be adapted locally. The dashboard's previous deployment has not been rechecked.
